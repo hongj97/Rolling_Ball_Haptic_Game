@@ -104,3 +104,12 @@ ProjectSettings/ 프로젝트 설정 / project settings
 - `HapticConnection` (+ `HapticSerial`) — 시리얼 연결(싱글턴, 핸드셰이크/자동탐지) / serial connection (singleton, handshake/auto-detect)
 - `OpeningFlow` — 오프닝 화면 흐름(이름/모드/연결) / opening flow (name/mode/connect)
 - `Leaderboard` / `LeaderboardView` — 로컬 영구 리더보드 / local persistent leaderboard
+
+
+---
+
+## 개발 노트 / Development note
+
+이 프로젝트는 개발 과정에서 **MCP(Model Context Protocol)** 를 활용해 AI 어시스턴트(Claude)가 Unity 에디터를 직접 조작하며 제작되었습니다. 씬 구성, 스크립트 작성·수정, UI 배치, 햅틱 연동 등을 MCP 브리지([MCP for Unity](https://github.com/CoplayDev/unity-mcp))를 통해 진행했습니다.
+
+*This project was built with the help of **MCP (Model Context Protocol)**: an AI assistant (Claude) drove the Unity Editor directly — scene setup, script authoring/editing, UI layout, and haptic integration — through the [MCP for Unity](https://github.com/CoplayDev/unity-mcp) bridge.*
